@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Research publications, ongoing projects, and academic profile of Chinedu Charles Alamezie.">
+  <meta name="description" content="Published research, open code and technical writing by Chinedu Charles Alamezie.">
   <meta property="og:title" content="Chinedu Charles Alamezie | Research">
   <meta property="og:description" content="Methane hydrate growth, transport modelling, and flow assurance research.">
   <meta property="og:type" content="website">
@@ -11,28 +11,49 @@
   <title>Chinedu Charles Alamezie | Research</title>
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="styles.css">
+  <style>
+    .researcher-name { color: var(--ink); font-size: clamp(16px, 2vw, 21px); font-weight: 650; margin: 0 0 12px; }
+    .publication-group + .publication-group { margin-top: 46px; }
+    .publication-group-title { font-size: clamp(19px, 2.25vw, 27px); font-weight: 620; margin: 0 0 14px; }
+    .publication-title {
+    font-size: clamp(21px, 2.2vw, 31px);
+    font-weight: 540;
+    letter-spacing: -0.035em;
+    line-height: 1.17;
+    margin: 16px 0 10px;
+    max-width: 930px;
+  }
+    .featured-publication { scroll-margin-top: 22px; }
+    .publication-body > .evidence-summary { line-height: 1.55; margin-top: 10px; max-width: 67ch; }
+    .evidence-links { display: flex; flex-wrap: wrap; gap: 8px 18px; margin-top: 16px; }
+    .evidence-links a, .project-source { font-size: 13px; font-weight: 650; line-height: 1.5; text-decoration: underline; text-underline-offset: 3px; }
+    .evidence-links a { display: inline-block; padding: 4px 0; }
+    .project-source { align-self: flex-start; margin: 0 0 22px; }
+    .evidence-links a:focus-visible, .project-source:focus-visible { outline: 2px solid currentColor; outline-offset: 3px; }
+  </style>
 </head>
 <body>
 <main>
   <header class="site-header">
-    <a class="wordmark" href="#top" aria-label="Back to top"><span class="wordmark-mark">CA</span><span>Research</span></a>
+    <a class="wordmark" href="#top" aria-label="Back to top"><span class="wordmark-mark" aria-hidden="true">CA</span><span>Chinedu Charles Alamezie</span></a>
     <nav class="nav-links" aria-label="Primary navigation">
-      <a href="#publications">Publications</a><a href="#projects">Projects</a><a href="#profile">Profile</a>
+      <a href="#publications">Publications</a><a href="#projects">Research outputs</a><a href="#profile">Profile</a>
     </nav>
   </header>
 
   <section class="hero" id="top">
     <div class="hero-copy">
+      <p class="researcher-name">Chinedu Charles Alamezie</p>
       <p class="eyebrow">Energy systems · hydrate kinetics · transport modelling</p>
       <h1>Engineering better models for <em>methane hydrate growth.</em></h1>
-      <p class="hero-intro">I study how intrinsic kinetics, heat transfer, and mass transfer interact during methane hydrate formation, with a focus on models that support safer flow-assurance decisions.</p>
+      <p class="hero-intro">My published work covers methane hydrate growth, transport modelling and flow restrictions in offshore wells. Explore the papers, code and figures below.</p>
       <div class="hero-actions">
-        <a class="button button-primary" href="#publications">View selected work <span aria-hidden="true">↓</span></a>
+        <a class="button button-primary" href="#featured-work">View featured research <span aria-hidden="true">↓</span></a>
         <a class="button button-secondary" href="mailto:ccalamezie@hotmail.com">Get in touch <span aria-hidden="true">↗</span></a>
       </div>
     </div>
-    <aside class="research-card" aria-label="Current research focus">
-      <div class="card-topline"><span>Current focus</span><span class="live-dot">Active research</span></div>
+    <aside class="research-card" aria-label="Research focus">
+      <div class="card-topline"><span>Research focus</span><span class="live-dot">Published work</span></div>
       <p class="research-question">When does hydrate growth shift from surface kinetics to transport control?</p>
       <div class="mechanism-map" aria-label="Research mechanisms">
         <div class="mechanism kinetic"><span>01</span><strong>Intrinsic kinetics</strong></div>
@@ -51,114 +72,136 @@
   <section class="section publications" id="publications">
     <div class="section-heading">
       <p class="section-number">01 / Selected work</p>
-      <div><h2>Publications</h2><p>Peer-reviewed articles, current working papers, and research commentary.</p></div>
+      <div><h2>Publications</h2><p>Published journal articles, SSRN working papers and research briefs.</p></div>
     </div>
-    <div class="publication-list">
-      <article class="publication-item">
-        <p class="publication-index">01</p>
-        <div class="publication-body">
-          <div class="publication-meta"><span>Research commentary</span><span>2026</span></div>
-          <h3>Methane Hydrate Research Brief #3: Are Kinetic Coefficients Really Transferable?</h3>
-          <p>LinkedIn article, 17 October 2026.</p>
-          <div class="tags" aria-label="Topics"><span>Hydrate kinetics</span><span>Coefficient transferability</span><span>Heat and mass transfer</span></div>
-        </div>
-        <a class="round-link" href="https://www.linkedin.com/pulse/methane-hydrate-research-brief-3-kinetic-coefficients-nedu-alamezie-temge" target="_blank" rel="noreferrer" aria-label="Open Methane Hydrate Research Brief 3">↗</a>
-      </article>
-      <article class="publication-item">
-        <p class="publication-index">02</p>
-        <div class="publication-body">
-          <div class="publication-meta"><span>Journal article</span><span>2026</span></div>
-          <h3>Physics-Informed Transient Modeling of Methane Hydrate Transport Restrictions Using Petrobras 3W Offshore Well-Event Data</h3>
-          <p>Energy &amp; Fuels. Published online October 2026.</p>
-          <div class="tags" aria-label="Topics"><span>Petrobras 3W</span><span>Hydrate restrictions</span><span>Field validation</span></div>
-        </div>
-        <a class="round-link" href="https://doi.org/10.1021/acs.energyfuels.6c03697" target="_blank" rel="noreferrer" aria-label="Open Energy and Fuels article">↗</a>
-      </article>
-      <article class="publication-item">
-        <p class="publication-index">03</p>
-        <div class="publication-body">
-          <div class="publication-meta"><span>Research commentary</span><span>2026</span></div>
-          <h3>Methane Hydrate Research Brief #2: What Alaska's 10-Month Production Test Is Teaching Us</h3>
-          <p>LinkedIn article, 26 August 2026.</p>
-          <div class="tags" aria-label="Topics"><span>Reservoir permeability</span><span>Production testing</span><span>Model validation</span></div>
-        </div>
-        <a class="round-link" href="https://www.linkedin.com/pulse/methane-hydrate-research-brief-2-what-alaskas-test-us-nedu-alamezie-meoqe" target="_blank" rel="noreferrer" aria-label="Open Methane Hydrate Research Brief 2">↗</a>
-      </article>
-      <article class="publication-item">
-        <p class="publication-index">04</p>
-        <div class="publication-body">
-          <div class="publication-meta"><span>Research commentary</span><span>2026</span></div>
-          <h3>Methane Hydrate Research in 2026: Seven Trends Defining the Next Phase</h3>
-          <p>LinkedIn article, July 2026.</p>
-          <div class="tags" aria-label="Topics"><span>Research trends</span><span>Energy systems</span><span>Methane hydrates</span></div>
-        </div>
-        <a class="round-link" href="https://www.linkedin.com/pulse/methane-hydrate-research-2026-seven-trends-defining-next-alamezie-vdoof" target="_blank" rel="noreferrer" aria-label="Open Methane Hydrate Research in 2026">↗</a>
-      </article>
-      <article class="publication-item">
-        <p class="publication-index">05</p>
-        <div class="publication-body">
-          <div class="publication-meta"><span>Journal article</span><span>2026</span></div>
-          <h3>The Effect of Dynamics and Mass Transfer Limitation on the Kinetic Growth Rate of Methane Gas Hydrates</h3>
-          <p>Journal of Petroleum Engineering &amp; Technology, 16(1), 76–84.</p>
-          <div class="tags" aria-label="Topics"><span>Mass transfer</span><span>Diffusivity</span><span>Flow assurance</span></div>
-        </div>
-        <a class="round-link" href="https://articles.stmjournals.com/articles/2026-vol16-the-effect-of-dynamics-and-mass-transfer-limitation-on-the-kinetic-growth-rate-of-methane-gas-hydrates" target="_blank" rel="noreferrer" aria-label="Open dynamics and mass transfer article">↗</a>
-      </article>
-      <article class="publication-item">
-        <p class="publication-index">06</p>
-        <div class="publication-body">
-          <div class="publication-meta"><span>Journal article</span><span>2026</span></div>
-          <h3>Comparing Analytical and Numerical Solutions to a Comprehensive Hydrate Kinetic Growth Model</h3>
-          <p>International Journal of Engineering Research &amp; Technology, 15(2).</p>
-          <div class="tags" aria-label="Topics"><span>Crank–Nicolson</span><span>PDEs</span><span>Kinetic growth</span></div>
-        </div>
-        <a class="round-link" href="https://www.ijert.org/comparing-analytical-and-numerical-solutions-to-a-comprehensive-hydrate-kinetic-growth-model-ijertv15is020795" target="_blank" rel="noreferrer" aria-label="Open analytical and numerical solutions article">↗</a>
-      </article>
-      <article class="publication-item">
-        <p class="publication-index">07</p>
-        <div class="publication-body">
-          <div class="publication-meta"><span>Working paper</span><span>2026</span></div>
-          <h3>A Data-Driven Approach for Estimating an Experimentally Derived Kinetic Parameter in Methane Hydrate Growth</h3>
-          <p>SSRN working paper, Chinedu Charles Alamezie.</p>
-          <div class="tags" aria-label="Topics"><span>Regression</span><span>Kinetic parameter</span><span>Model validation</span></div>
-        </div>
-        <a class="round-link" href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6944011" target="_blank" rel="noreferrer" aria-label="Open data-driven working paper">↗</a>
-      </article>
-      <article class="publication-item">
-        <p class="publication-index">08</p>
-        <div class="publication-body">
-          <div class="publication-meta"><span>Working paper</span><span>2026</span></div>
-          <h3>Comparing Arrhenius, Regression, and Hybrid Models for an Apparent Methane Hydrate Growth Parameter from Sparse Experimental Data</h3>
-          <p>SSRN working paper, Chinedu Charles Alamezie.</p>
-          <div class="tags" aria-label="Topics"><span>Arrhenius</span><span>Sparse data</span><span>Uncertainty</span></div>
-        </div>
-        <a class="round-link" href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7120555" target="_blank" rel="noreferrer" aria-label="Open model comparison working paper">↗</a>
-      </article>
-    </div>
+    <section class="publication-group" aria-labelledby="journal-articles">
+      <h3 class="publication-group-title" id="journal-articles">Journal articles</h3>
+      <div class="publication-list">
+        <article class="publication-item featured-publication" id="featured-work">
+          <p class="publication-index">01</p>
+          <div class="publication-body">
+            <div class="publication-meta"><span>Featured journal article</span><span>2026</span></div>
+            <h4 class="publication-title">Physics-Informed Transient Modeling of Methane Hydrate Transport Restrictions Using Petrobras 3W Offshore Well-Event Data</h4>
+            <p>Energy &amp; Fuels. Published online 12 October 2026.</p>
+            <p class="evidence-summary">I used labelled Petrobras 3W well events to assess modelled signatures of hydrate-related restrictions. The data do not independently verify deposit thickness or a general forecasting lead time.</p>
+            <div class="tags" aria-label="Topics"><span>Petrobras 3W</span><span>Hydrate restrictions</span><span>Labelled offshore well events</span></div>
+            <div class="evidence-links" aria-label="Paper and supporting material">
+              <a href="https://doi.org/10.1021/acs.energyfuels.6c03697">Read the paper</a>
+              <a href="https://github.com/icon005/hydrate-restriction-transport-3w">Code and processed results</a>
+              <a href="https://github.com/icon005/hydrate-restriction-transport-3w/tree/main/figures">View figures</a>
+            </div>
+          </div>
+          <a class="round-link" href="https://doi.org/10.1021/acs.energyfuels.6c03697" target="_blank" rel="noreferrer" aria-label="Open Energy and Fuels article">↗</a>
+        </article>
+        <article class="publication-item">
+          <p class="publication-index">02</p>
+          <div class="publication-body">
+            <div class="publication-meta"><span>Journal article</span><span>2026</span></div>
+            <h4 class="publication-title">The Effect of Dynamics and Mass Transfer Limitation on the Kinetic Growth Rate of Methane Gas Hydrates</h4>
+            <p>Journal of Petroleum Engineering &amp; Technology, 16(1), 76–84.</p>
+            <div class="tags" aria-label="Topics"><span>Mass transfer</span><span>Diffusivity</span><span>Flow assurance</span></div>
+          </div>
+          <a class="round-link" href="https://articles.stmjournals.com/articles/2026-vol16-the-effect-of-dynamics-and-mass-transfer-limitation-on-the-kinetic-growth-rate-of-methane-gas-hydrates" target="_blank" rel="noreferrer" aria-label="Open dynamics and mass transfer article">↗</a>
+        </article>
+        <article class="publication-item">
+          <p class="publication-index">03</p>
+          <div class="publication-body">
+            <div class="publication-meta"><span>Journal article</span><span>2026</span></div>
+            <h4 class="publication-title">Comparing Analytical and Numerical Solutions to a Comprehensive Hydrate Kinetic Growth Model</h4>
+            <p>International Journal of Engineering Research &amp; Technology, 15(2).</p>
+            <div class="tags" aria-label="Topics"><span>Crank–Nicolson</span><span>PDEs</span><span>Kinetic growth</span></div>
+          </div>
+          <a class="round-link" href="https://www.ijert.org/comparing-analytical-and-numerical-solutions-to-a-comprehensive-hydrate-kinetic-growth-model-ijertv15is020795" target="_blank" rel="noreferrer" aria-label="Open analytical and numerical solutions article">↗</a>
+        </article>
+      </div>
+    </section>
+    <section class="publication-group" aria-labelledby="working-papers">
+      <h3 class="publication-group-title" id="working-papers">Working papers</h3>
+      <div class="publication-list">
+        <article class="publication-item">
+          <p class="publication-index">04</p>
+          <div class="publication-body">
+            <div class="publication-meta"><span>Working paper</span><span>2026</span></div>
+            <h4 class="publication-title">A Data-Driven Approach for Estimating an Experimentally Derived Kinetic Parameter in Methane Hydrate Growth</h4>
+            <p>SSRN working paper, Chinedu Charles Alamezie.</p>
+            <div class="tags" aria-label="Topics"><span>Regression</span><span>Kinetic parameter</span><span>Model validation</span></div>
+          </div>
+          <a class="round-link" href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6944011" target="_blank" rel="noreferrer" aria-label="Open data-driven working paper">↗</a>
+        </article>
+        <article class="publication-item">
+          <p class="publication-index">05</p>
+          <div class="publication-body">
+            <div class="publication-meta"><span>Working paper</span><span>2026</span></div>
+            <h4 class="publication-title">Comparing Arrhenius, Regression, and Hybrid Models for an Apparent Methane Hydrate Growth Parameter from Sparse Experimental Data</h4>
+            <p>SSRN working paper, Chinedu Charles Alamezie.</p>
+            <div class="tags" aria-label="Topics"><span>Arrhenius</span><span>Sparse data</span><span>Uncertainty</span></div>
+          </div>
+          <a class="round-link" href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7120555" target="_blank" rel="noreferrer" aria-label="Open model comparison working paper">↗</a>
+        </article>
+      </div>
+    </section>
+    <section class="publication-group" aria-labelledby="research-briefs">
+      <h3 class="publication-group-title" id="research-briefs">Research briefs</h3>
+      <div class="publication-list">
+        <article class="publication-item">
+          <p class="publication-index">06</p>
+          <div class="publication-body">
+            <div class="publication-meta"><span>Research commentary</span><span>2026</span></div>
+            <h4 class="publication-title">Methane Hydrate Research Brief #3: Are Kinetic Coefficients Really Transferable?</h4>
+            <p>LinkedIn article, 17 October 2026.</p>
+            <div class="tags" aria-label="Topics"><span>Hydrate kinetics</span><span>Coefficient transferability</span><span>Heat and mass transfer</span></div>
+          </div>
+          <a class="round-link" href="https://www.linkedin.com/pulse/methane-hydrate-research-brief-3-kinetic-coefficients-nedu-alamezie-temge" target="_blank" rel="noreferrer" aria-label="Open Methane Hydrate Research Brief 3">↗</a>
+        </article>
+        <article class="publication-item">
+          <p class="publication-index">07</p>
+          <div class="publication-body">
+            <div class="publication-meta"><span>Research commentary</span><span>2026</span></div>
+            <h4 class="publication-title">Methane Hydrate Research Brief #2: What Alaska's 10-Month Production Test Is Teaching Us</h4>
+            <p>LinkedIn article, 26 August 2026.</p>
+            <div class="tags" aria-label="Topics"><span>Reservoir permeability</span><span>Production testing</span><span>Model validation</span></div>
+          </div>
+          <a class="round-link" href="https://www.linkedin.com/pulse/methane-hydrate-research-brief-2-what-alaskas-test-us-nedu-alamezie-meoqe" target="_blank" rel="noreferrer" aria-label="Open Methane Hydrate Research Brief 2">↗</a>
+        </article>
+        <article class="publication-item">
+          <p class="publication-index">08</p>
+          <div class="publication-body">
+            <div class="publication-meta"><span>Research commentary</span><span>2026</span></div>
+            <h4 class="publication-title">Methane Hydrate Research in 2026: Seven Trends Defining the Next Phase</h4>
+            <p>LinkedIn article, July 2026.</p>
+            <div class="tags" aria-label="Topics"><span>Research trends</span><span>Energy systems</span><span>Methane hydrates</span></div>
+          </div>
+          <a class="round-link" href="https://www.linkedin.com/pulse/methane-hydrate-research-2026-seven-trends-defining-next-alamezie-vdoof" target="_blank" rel="noreferrer" aria-label="Open Methane Hydrate Research in 2026">↗</a>
+        </article>
+      </div>
+    </section>
   </section>
 
   <section class="section projects" id="projects">
     <div class="section-heading projects-heading">
-      <p class="section-number">02 / In progress</p>
-      <div><h2>Ongoing projects</h2><p>Current work spanning physical modelling, computation, and model assessment.</p></div>
+      <p class="section-number">02 / Research outputs</p>
+      <div><h2>Research outputs</h2><p>Published studies and public working papers on hydrate growth and transport.</p></div>
     </div>
     <div class="project-grid">
       <article class="project-card project-1">
-        <div class="project-topline"><span>Active model development</span><span>01</span></div>
-        <h3>Mechanism-resolved hydrate growth model</h3>
-        <p>A coupled framework that represents intrinsic kinetics alongside heat and mass transfer constraints as hydrate growth progresses.</p>
-        <div class="project-detail"><span>Primary methods</span><strong>Mass and energy balances · transport equations</strong></div>
+        <div class="project-topline"><span>Journal article</span><span>01</span></div>
+        <h3>Dynamics and mass transfer in hydrate growth</h3>
+        <p>This published study examines how dynamics and methane mass-transfer limitations affect modelled hydrate growth rates.</p>
+        <a class="project-source" href="https://articles.stmjournals.com/articles/2026-vol16-the-effect-of-dynamics-and-mass-transfer-limitation-on-the-kinetic-growth-rate-of-methane-gas-hydrates">Read the mass-transfer paper</a>
+        <div class="project-detail"><span>Primary methods</span><strong>Kinetic growth modelling · mass transfer</strong></div>
       </article>
       <article class="project-card project-2">
-        <div class="project-topline"><span>Manuscript development</span><span>02</span></div>
-        <h3>Robust inference from sparse growth data</h3>
-        <p>A careful reassessment of apparent kinetic-parameter prediction, including repeated validation, uncertainty bounds, parameter stability, and physical claim limits.</p>
-        <div class="project-detail"><span>Primary methods</span><strong>Regression · bootstrap analysis · model comparison</strong></div>
+        <div class="project-topline"><span>Public working paper</span><span>02</span></div>
+        <h3>Estimating an apparent growth coefficient</h3>
+        <p>This working paper compares Arrhenius, regression and hybrid models for an apparent methane hydrate growth parameter estimated from sparse data.</p>
+        <a class="project-source" href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7120555">Read the SSRN working paper</a>
+        <div class="project-detail"><span>Primary methods</span><strong>Arrhenius models · regression · model comparison</strong></div>
       </article>
       <article class="project-card project-3">
-        <div class="project-topline"><span>Computational methods</span><span>03</span></div>
-        <h3>Advection–diffusion growth benchmarks</h3>
-        <p>Analytical and numerical benchmarks for non-homogeneous transport equations with practical boundary conditions and source terms.</p>
+        <div class="project-topline"><span>Journal article</span><span>03</span></div>
+        <h3>Analytical and numerical modelling</h3>
+        <p>This published study compares analytical and finite-difference solutions to a one-dimensional advection–diffusion equation.</p>
+        <a class="project-source" href="https://www.ijert.org/comparing-analytical-and-numerical-solutions-to-a-comprehensive-hydrate-kinetic-growth-model-ijertv15is020795">Read the numerical study</a>
         <div class="project-detail"><span>Primary methods</span><strong>Separation of variables · Crank–Nicolson</strong></div>
       </article>
     </div>
@@ -166,14 +209,14 @@
 
   <section class="section profile" id="profile">
     <div class="profile-intro">
-      <p class="section-number">03 / Academic profile</p>
+      <p class="section-number">03 / Profile</p>
       <h2>Chinedu Charles Alamezie</h2>
       <p class="profile-role">Researcher in methane hydrate growth and transport modelling</p>
     </div>
     <div class="profile-content">
-      <p class="profile-bio">My research examines methane hydrate formation in production systems. I develop and test mathematical and data-informed models that connect laboratory-scale evidence with the transport processes relevant to subsea pipelines.</p>
+      <p class="profile-bio">I work on methane hydrate growth, transport modelling and flow assurance. My Energy &amp; Fuels study uses Petrobras 3W offshore well records, and the associated scripts and processed results are publicly available.</p>
       <dl class="profile-details">
-        <div><dt>Affiliation</dt><dd>School of Engineering, University of Aberdeen</dd></div>
+
         <div><dt>Research areas</dt><dd>Gas hydrates, flow assurance, kinetic modelling, heat and mass transfer</dd></div>
         <div><dt>Methods</dt><dd>Analytical modelling, numerical simulation, regression, uncertainty analysis</dd></div>
       </dl>
